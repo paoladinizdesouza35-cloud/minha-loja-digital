@@ -1,0 +1,117 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", "Segoe UI", system-ui, sans-serif;
+    background-color: #f4d6ec;
+    color: #2a2a2a;
+    line-height: 1.7;
+}
+
+
+header {
+    background: linear-gradient(135deg, #c227b0, #a255ad);
+    color: #fff;
+    padding: 40px 15px;
+    text-align: center;
+    border-bottom-left-radius: 50% 15%;
+    border-bottom-right-radius: 50% 15%;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    font-family: "Playfair Display", "Georgia", serif;
+    font-size: 32px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+
+main {
+    display: flex;
+    padding: 50px 15px;
+    justify-content: center;
+}
+
+.produto {
+    background-color: #ffffff;
+
+    height: 800px;
+    object-fit: cover;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.produto-img {
+    position:absolute;
+    width: 100px;
+    height: 200px;
+    top: 200px;
+    left:300px;
+}
+
+.produto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.produto h2 {
+    margin-bottom: 14px;
+    color: #f014a7;
+    font-weight: 600;
+}
+
+.produto p {
+    font-size: 15px;
+    margin: 8px 0;
+}
+
+.produto span {
+    font-weight: 600;
+}
+
+hr {
+    border: none;
+    height: 1px;
+    background-color: #e5e5e5;
+    margin: 16px 0;
+}
+
+.produto h3 {
+    color: #f014a7;
+    margin: 8px 0;
+    font-weight: 600;
+}
+
+#preco-final-frete {
+    color: #f014a7;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+
+@media (max-width: 480px) {
+    main {
+        padding: 25px 15px;
+    }
+
+    .produto {
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+}
+article {
+    font-weight: bold;
+}
+img {
+    justify-content: center;
+    display: flex;
+}
